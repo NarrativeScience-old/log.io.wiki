@@ -8,7 +8,7 @@ start on runlevel [2345]
 stop on runlevel [016]
 respawn
 
-exec su -s /bin/sh -c 'exec "$0" "$@"' logio -- /usr/local/bin/log.io-server
+exec su -s /bin/sh -c 'exec "$0" "$@"' ubuntu -- /usr/local/bin/log.io-server
 ```
 
 For the harvester, paste the following into  `/etc/init/log.io-harvester.conf`:
@@ -18,7 +18,7 @@ start on runlevel [2345]
 stop on runlevel [016]
 respawn
 
-exec su -s /bin/sh -c 'exec "$0" "$@"' logio -- /usr/local/bin/log.io-harvester
+exec su -s /bin/sh -c 'exec "$0" "$@"' ubuntu -- /usr/local/bin/log.io-harvester
 ```
 
 The server and/or harvester will now launch on machine startup.
